@@ -45,8 +45,10 @@ This repository also hosts independent scripts for a polished Waybar experience:
 [**🎧 WirePlumber Audio Label**](examples/wireplumber_label/)
 A standalone Waybar audio status module with reliable headphone virtualization detection. **Note:** This script is totally independent and does not require `weather.sh` to function.
 
----
+[**📡 Network (Waybar + Wofi + Polkit)**](examples/network/)
+A Waybar `network` module configuration with `wifi-menu.sh` (Wofi Wi-Fi menu with `psk-flags 0` credential storage and no Wofi history cache), Polkit rule guidance (`50-nm-wifi.rules`) for passwordless NetworkManager actions without a background secret agent, and middle-click public IP notification and clipboard copy. **Note:** This example is independent and does not require `weather.sh` to function.
 
+---
 
 ## Installation and Configuration
 **Install script**
