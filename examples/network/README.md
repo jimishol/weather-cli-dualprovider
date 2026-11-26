@@ -59,7 +59,7 @@ Add to `~/.config/waybar/config.jsonc` and reload Waybar (`pkill -SIGUSR2 waybar
       "tooltip-format-ethernet": "{ifname}   {ipaddr}\n {bandwidthDownBits}   {bandwidthUpBits}",
       "tooltip-format-disconnected": "Disconnected",
       "tooltip-format-disabled": "Wi-Fi disabled (rfkill)",
-      "on-click": "$HOME/.config/waybar/scripts/wifi-menu.sh",
+      "on-click-right": "$HOME/.config/waybar/scripts/wifi-menu.sh",
       "on-click-middle": "IP=$(curl -fs checkip.dynu.com | sed 's/.*: //') && { notify-send -u low 'Public IP' \"$IP\"; printf '%s' \"$IP\" | wl-copy; }"
     },
 ```
