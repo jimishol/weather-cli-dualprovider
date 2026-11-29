@@ -58,8 +58,8 @@ Test your configuration by running:
 
 ```bash
 hyprlock --config ./hyprlock.conf
+```
 
----
 
 ## Troubleshooting
 
@@ -70,4 +70,5 @@ If `hyprlock` ever hangs or gets stuck and refuses to unlock, switch to another 
 alias unlock="pkill -9 hyprlock; hyprctl --instance 0 eval 'hl.clear_crashed_lockscreen()'; chvt 2 && exit"
 
 ```
-> **Note:** `hl.clear_crashed_lockscreen()` comes from a custom `hl` Hyprland plugin/Lua setup, `--instance 0` targets Hyprland instance `0`, and `chvt 2` assumes Hyprland is running on TTY2. Adjust the instance number and TTY to match your own setup (or switch TTYs manually with `Ctrl+Alt+Fn`).
+
+***Note:** `hl.clear_crashed_lockscreen()` comes from a custom `hl` Hyprland plugin/Lua setup, `--instance 0` targets Hyprland instance `0`, and `chvt 2` assumes Hyprland is running on TTY2. Adjust the instance number and TTY to match your own setup (or switch TTYs manually with `Ctrl+Alt+Fn`).*
